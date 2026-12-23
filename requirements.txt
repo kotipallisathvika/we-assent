@@ -1,0 +1,34 @@
+# Core Document Processing (No poppler dependency needed on Windows)
+pymupdf>=1.23.0
+python-docx>=1.0.0
+pillow>=10.0.0
+opencv-python-headless>=4.8.0
+
+# Deep Learning / Offline OCR for Telugu
+easyocr>=1.7.0
+
+# Modern REST API Backend & Server (Flask)
+flask>=3.0.0
+flask-cors>=4.0.0
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.9
+
+# Offline & Neural Translation (Zero paid cloud APIs)
+deep-translator>=1.11.0
+transformers>=4.35.0
+sentencepiece>=0.1.99
+sacremoses>=0.0.53
+
+# Voice / Audio Synthesis
+gTTS>=2.5.0
+
+# Utilities
+numpy>=1.24.0
+python-dotenv>=1.0.0
+# Sovereign Indian AI (Sarvam AI for Indic Handwriting OCR & Translation)
+sarvamai>=0.1.35
+
+# Database (PostgreSQL & ORM)
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
