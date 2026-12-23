@@ -1,30 +1,72 @@
 # We Assent
 
-We Assent is a legal-agreement processing application with a Python backend and a React/Vite frontend. It supports document extraction, OCR, translation, agreement processing, and export workflows.
+We Assent is a web application for processing legal agreements. It combines document extraction, OCR, translation, legal-entity handling, and document export in one workflow.
 
-## Project structure
+## Main features
 
-- `backend/` – API routes, document parsing, OCR, translation, database, and export services
-- `frontend/` – React/Vite user interface
-- `main.py` – application entry point
+- Upload and process PDF, DOCX, and image files
+- Extract text from documents using parsers and OCR
+- Translate extracted content
+- Process legal-agreement information and entities
+- Export processed content to DOCX and PDF
+- React-based frontend with a Python backend API
 
-## Backend setup
+## Technology stack
 
-Create and activate a virtual environment, then install dependencies:
+- **Frontend:** React, Vite, JavaScript
+- **Backend:** Python
+- **Document processing:** PDF/DOCX parsers and OCR services
+- **Data layer:** Database models and repository services
+
+## Repository structure
+
+```text
+We Assent/
+├── backend/       # API, parsers, OCR, translation, database, and export services
+├── frontend/      # React/Vite user interface
+├── main.py        # Application entry point
+├── requirements.txt
+└── package.json
+```
+
+## Prerequisites
+
+Install the following before starting:
+
+- Python 3.10 or newer
+- Node.js and npm
+- Git
+
+## Backend installation and startup
+
+From the project root:
 
 ```bash
 python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
 ```
 
-Start the backend with:
+Windows:
 
 ```bash
+.venv\Scripts\activate
+```
+
+macOS/Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+Install Python dependencies and start the backend:
+
+```bash
+pip install -r requirements.txt
 python main.py
 ```
 
-## Frontend setup
+## Frontend installation and startup
+
+Open a second terminal:
 
 ```bash
 cd frontend
@@ -32,10 +74,23 @@ npm install
 npm run dev
 ```
 
-## Configuration
+Open the local URL shown by Vite in your browser.
 
-Keep credentials and API keys in a local `.env` file. Do not commit secrets; `.env` files are ignored by Git.
+## Environment variables
+
+Store API keys, database credentials, and other secrets in a local `.env` file. Never commit secrets to GitHub. Environment files are excluded through `.gitignore`.
+
+## Development notes
+
+- Keep frontend and backend running in separate terminals.
+- Add new API endpoints under `backend/api/routes/`.
+- Add document-processing logic under `backend/parsers/` or `backend/services/`.
+- Add UI components under `frontend/src/components/`.
+
+## Repository
+
+https://github.com/kotipallisathvika/we-assent
 
 ## License
 
-Add the project license here before distributing the application.
+Add the appropriate project license before production or public distribution.
